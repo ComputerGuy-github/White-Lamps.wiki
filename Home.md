@@ -1,5 +1,4 @@
-<details>
-<summary># Description </summary>
+# description
 
 ## This Covers All The Things This Pack Adds
 
